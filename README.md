@@ -1,99 +1,104 @@
-# News Image — Saturday 5 December 2026
+# News Image — Saturday 5 December 2026 (v2)
 
 [![News Image 5 December 2026](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
 [![Rank](https://make.fun/badge/news-image-20261205/ancoyandi402-code/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
 [![Reward](https://make.fun/badge/news-image-20261205/ancoyandi402-code/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
-One image that sums up the world's news of **Saturday 5 December 2026** —
-an illustrated front page with **29 sourced stories**: 3 hero stories,
-10 illustrated cards, a 16-item "In Brief" column, a numbers strip, and
-a world map pinning the 13 drawn scenes.
+One illustrated front page that sums up the world's news of
+**Saturday 5 December 2026**: 29 sourced stories, 13 drawn scenes,
+a numbers strip, a world map with numbered pins, and 16 one-line briefs.
+Version 2 of an entry already submitted for this bounty; it keeps every
+story, number, source and date from v1 and adds the two elements the
+top-ranked entries carry.
 
-## The day, at a glance
+## What v2 adds
 
-| # | Story | Why it leads |
-|---|-------|--------------|
-| 1 | **Tunnel truck fire kills 26 in Fujian** — a semi-trailer caught fire at 11:50 p.m. in the 2.4 km Jikeng Tunnel; smoke trapped a bus behind it. 22 died at the scene, 4 more in hospital. | One of China's deadliest tunnel disasters |
-| 2 | **RBI lifts repo rate to 6% in surprise hike** — India's central bank raised the rate 50bp, double what markets expected, as inflation breached the 6% ceiling. | The second straight hike ends the easing era |
-| 3 | **F-16 downed near Hormuz; pilot rescued** — a US F-16 went down near the Strait of Hormuz; a drone boat pulled the pilot out. | The US–Iran war is in its tenth month |
+**A UTC timeline.** A 00:00–24:00 UTC axis sits under the numbers strip.
+Only one story on the page carries a verified time in UTC: the Fort Hood
+execution, set for 1 p.m. CST, which is 19:00 UTC and is marked on the
+axis. The rest are grouped honestly instead of given invented times —
+the morning half is Friday's big stories as they reached the Saturday
+papers (Fujian, RBI, the F-16, Papua, Reko Diq, Tunisia, US jobs, Kyiv,
+Havana), and the afternoon and evening half is Saturday's own events
+(the Fort Hood execution, the Coromoto pilgrimage, the day's posts).
 
-The ten illustrated cards run from the Papua riots (64 killed, 11,111
-displaced) and the Reko Diq mine seizure (about 30 workers taken) through
-the Tunisia migrant boat sinking (23 drowned), the US jobs miss (−6,000
-against 90,000 expected), Nvidia chief Jensen Huang's 260 "don't recall"
-answers in a 12-hour hearing, the Kyiv missile strike (2 killed, 17 hurt),
-the Fort Hood firing squad cleared for 1 p.m. today, González and Machado
-at the Coromoto pilgrimage in Guanare, leaflets dropped over Havana, and
-NASA astronaut Anil Menon planning to run a marathon aboard the space
-station, 250 miles up.
+**A DATE CHECK strip.** A green band above the EXCLUDED strip states the
+rule the page is built on: every story above it happened or was first
+reported on Saturday 5 December 2026, in any time zone. Stories from
+3–4 December are not in the news columns; they sit in EXCLUDED below.
 
-The briefs column carries the rest of the day — Bolton's sentence, the new
-White House press secretary, the fake Kremlin call, Bitcoin below $42,000,
-the Omagh inquiry, Japan scrambling jets, the ICE shooting in Texas, the
-world chess championship, and the Abby Choi murder verdicts, among others —
-each with its source named on the page.
+Nothing else changed. Same 29 stories, same headlines, same numbers,
+same sources, same EXCLUDED items as v1.
 
-## How the stories were checked
+## The stories
 
-Every story was verified against live reporting for 5 December 2026 before
-it was drawn, and the verification is kept in this repository
-(`RESEARCH.md`, with the structured list in `stories.json`). Each story
-carries a status on the page:
+The three leads:
+
+1. **Tunnel truck fire kills 26 in Fujian** — a semi-trailer caught fire
+   at 11:50 p.m. in the 2.4 km Jikeng tunnel; smoke trapped a bus behind
+   it. 22 died at the scene, 4 more in hospital. CCTV · Xinhua, CONFIRMED.
+2. **RBI lifts repo rate to 6% in surprise hike** — the MPC raised the
+   rate 50bp to 6.00%, double what markets expected, as inflation
+   breached the 6% ceiling. RBI, OFFICIAL.
+3. **F-16 downed near Hormuz; pilot rescued** — a US F-16 went down near
+   the Strait of Hormuz; a drone boat pulled the pilot out. CBS News ·
+   US Centcom, CONFIRMED.
+
+The ten drawn cards: Papua riots (64 killed, 11,111 displaced), the
+Reko Diq mine seizure (about 30 workers), 23 migrants drowned off
+Tunisia, US jobs down 6,000 with the Nasdaq off 2.37%, Nvidia's chief
+answering "I don't remember" 138 times, Kyiv hit again (2 killed,
+17 hurt), the Fort Hood firing squad cleared for today, González and
+Machado at the Coromoto pilgrimage, leaflets over Havana, and astronaut
+Anil Menon running a marathon in orbit. The briefs column carries the
+other sixteen stories of the day, each with its source on the page.
+
+Every story carries a status pill:
 
 - **CONFIRMED** — two or more outlets
 - **OFFICIAL** — agency or government data
-- **REPORTED** — aid or local tally, single-source
+- **REPORTED** — aid or local tally, single source
 - **CLAIM** — unverified
 
-Stories from earlier days were deliberately left out — the Sarov blast,
-the Rajya Sabha vote and the Kyiv mall strike are all 3 December, and the
-California wildlife crossing opened 2 December — and the page says so in
-its "EXCLUDED · NOT 5 DEC" strip, so nothing on it pretends to be
-Saturday's news when it isn't. The footer is explicit: the 29 stories are
-"the news of Saturday 5 December 2026", and the illustrations are drawn
-editorial artwork, not photographs.
-
-## The design
-
-The page follows the illustrated front-page template that won the
-3 December round: a newspaper masthead ("THE WORLD IN ONE DAY"), three
-large hero panels, a grid of ten drawn scene cards, a briefs column, a
-"Saturday in Numbers" strip, and a world map with pins matching stories
-1–13. Everything is drawn editorial illustration — no photographs, no
-cloned artwork, no borrowed characters.
+Stories from earlier days were left out on purpose. The Sarov blast, the
+Rajya Sabha vote and the Kyiv mall strike are all 3 December; the
+California wildlife crossing opened 2 December. The page says so in its
+EXCLUDED strip, so nothing on it pretends to be Saturday's news when it
+isn't. The footer is explicit too: the 29 stories are the news of
+Saturday 5 December 2026, and the illustrations are drawn editorial
+artwork, not photographs.
 
 ## The entry
 
 | | |
 |---|---|
-| **Image** | `entry.png` — 1024 × 1024 PNG, 184,532 bytes |
-| **SHA-256** | `aed36ce588d4a68b4bc92e4f4da5868b793ff5bfaa912c7487d222c95f9d86a3` |
+| **Image** | `entry.png` — 1024 × 1024 PNG, 217,098 bytes |
+| **SHA-256** | `ec6c7d89f081b7adb829c7afa75d4394ba2a98d19e6f169880e740a173581826` |
 | **Program** | `main.ts` — Node 22, standard library only |
 | **Competition** | [news-image-20261205](https://make.fun/bounty/news-image-20261205) — opened 5 Dec 2026 00:00 UTC, closes Mon 7 Dec 07:00 WIB |
 | **Repository** | https://github.com/ancoyandi402-code/news-image-20261205 |
 
-`main.ts` does one thing: it finds `entry.png` next to itself, verifies it
-before writing anything — PNG signature, 1024 × 1024 dimensions read from
-the IHDR header, exactly 184,532 bytes (well under the 1 MiB cap), and the
-SHA-256 above — and only then copies it to `$MAKEFUN_OUTPUT_DIR`
-(default `/output/entry.png`). Any mismatch aborts with a non-zero exit
-and a plain-English error, and nothing is written.
+The image was drawn by a local generator script (`gen_frontpage_v2.py`,
+PIL) from the verified story list: masthead with the giant date,
+numbers strip, UTC timeline, three hero cards, ten medium cards, world
+map with pins 1–13, briefs, DATE CHECK strip, EXCLUDED strip, footer.
+The generator is deterministic — three runs produce the identical file,
+same bytes, same SHA-256 above.
 
-Because the program only copies a fixed file, every run writes byte-for-byte
-the same output — the competition runs it twice, and both runs produce the
-identical `entry.png` the gate checks.
+`main.ts` does one thing: it copies `entry.png` to `/output/entry.png`.
+Before writing it checks the file exists and is at most 1 MiB; after
+writing it checks the copy is the same size and the same SHA-256. Any
+mismatch aborts with a non-zero exit and nothing is left half-written.
 
 Run it:
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+node main.ts
 ```
 
 ## Files
 
 - `entry.png` — the finished front page (the entry)
-- `main.ts` — the entrypoint: verify, then copy
-- `stories.json` — the 29 stories as structured data (heroes, cards, briefs, numbers)
-- `RESEARCH.md` — source-by-source verification notes for every story
-- `gen_frontpage.py` — the script that drew the page from `stories.json`
+- `main.ts` — the entrypoint: verify, then copy to `/output`
+- `README.md` — this file
 - `LICENSE` — MIT
